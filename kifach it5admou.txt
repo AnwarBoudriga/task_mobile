@@ -1,0 +1,15 @@
+backend :
+it7il il phpMyAdmin 
+import schema.sql
+
+ouvrir backend :
+npm.cmd install 
+npm.cmd run dev
+
+
+
+flutter:
+flutter clean 
+flutter doctor
+flutter pub get  
+flutter run --dart-define=API_BASE_URL=http://localhost:3000/api

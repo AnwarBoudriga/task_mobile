@@ -1,0 +1,26 @@
+name: task_app
+description: "Task manager with projects, members, chat and calendar (Arabic / English)."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+version: 1.0.0+1
+
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations: # RTL + Arabic date pickers / dialogs
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  http: ^1.2.2
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
